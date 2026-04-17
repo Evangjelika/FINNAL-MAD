@@ -1,0 +1,48 @@
+<resources>
+    <navigation xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <activity
+            android:id="@+id/loginActivity"
+            android:name="com.zerobite.ui.auth.LoginActivity"
+            android:label="Login"
+            app:destination="@id/homeActivity" />
+
+        <activity
+            android:id="@+id/homeActivity"
+            android:name="com.zerobite.ui.home.HomeActivity"
+            android:label="Home" />
+
+        <activity
+            android:id="@+id/claimsActivity"
+            android:name="com.zerobite.ui.claims.ClaimsActivity"
+            android:label="Claims" />
+
+        <activity
+            android:id="@+id/profileActivity"
+            android:name="com.zerobite.ui.profile.ProfileActivity"
+            android:label="Profile" />
+
+        <activity
+            android:id="@+id/adminActivity"
+            android:name="com.zerobite.ui.admin.AdminActivity"
+            android:label="Admin" />
+
+        <action
+            android:id="@+id/action_loginActivity_to_homeActivity"
+            app:destination="@id/homeActivity" />
+
+        <action
+            android:id="@+id/action_homeActivity_to_claimsActivity"
+            app:destination="@id/claimsActivity" />
+
+        <action
+            android:id="@+id/action_homeActivity_to_profileActivity"
+            app:destination="@id/profileActivity" />
+
+        <action
+            android:id="@+id/action_homeActivity_to_adminActivity"
+            app:destination="@id/adminActivity" />
+
+    </navigation>
+</resources>

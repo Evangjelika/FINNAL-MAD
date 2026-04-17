@@ -1,0 +1,13 @@
+<resources>
+    <accessibility-config>
+        <accessibility>
+            <enabled>true</enabled>
+            <screenReaderSupport>true</screenReaderSupport>
+            <highContrastMode>false</highContrastMode>
+            <textScaling>
+                <scaleFactor>1.0</scaleFactor>
+            </textScaling>
+            <touchExploration>true</touchExploration>
+        </accessibility>
+    </accessibility-config>
+</resources>

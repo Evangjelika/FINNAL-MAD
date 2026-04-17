@@ -1,0 +1,11 @@
+<resources>
+    <backup>
+        <include>
+            <item>files/</item>
+        </include>
+        <exclude>
+            <item>files/temp/</item>
+            <item>files/cache/</item>
+        </exclude>
+    </backup>
+</resources>

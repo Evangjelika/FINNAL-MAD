@@ -1,0 +1,149 @@
+{
+  "restaurants": [
+    {
+      "id": "rest_001",
+      "name": "Dabu Dabu Lemong",
+      "category": "Restaurant",
+      "latitude": 1.4751,
+      "longitude": 124.8288,
+      "address": "Jl. Piere Tendean, Manado",
+      "phone": "+62 431 123456",
+      "discount": 50,
+      "freeFood": true,
+      "description": "Traditional North Sulawesi cuisine",
+      "imageUrl": "https://via.placeholder.com/300x200?text=Dabu+Dabu+Lemong"
+    },
+    {
+      "id": "rest_002",
+      "name": "Raja Oci Restaurant",
+      "category": "Restaurant",
+      "latitude": 1.4821,
+      "longitude": 124.8352,
+      "address": "Jl. Sam Ratulangi, Manado",
+      "phone": "+62 431 234567",
+      "discount": 25,
+      "freeFood": false,
+      "description": "Seafood specialties and grilled fish",
+      "imageUrl": "https://via.placeholder.com/300x200?text=Raja+Oci"
+    },
+    {
+      "id": "rest_003",
+      "name": "City Extra Seafood",
+      "category": "Restaurant",
+      "latitude": 1.4895,
+      "longitude": 124.8421,
+      "address": "Jl. 17 Agustus, Manado",
+      "phone": "+62 431 345678",
+      "discount": 75,
+      "freeFood": true,
+      "description": "Premium seafood dining experience",
+      "imageUrl": "https://via.placeholder.com/300x200?text=City+Extra"
+    },
+    {
+      "id": "rest_004",
+      "name": "Raja Sate BBQ & Asian",
+      "category": "Restaurant",
+      "latitude": 1.4756,
+      "longitude": 124.8156,
+      "address": "Jl. Bukit Barito, Manado",
+      "phone": "+62 431 456789",
+      "discount": 50,
+      "freeFood": true,
+      "description": "BBQ grilled meats and Asian fusion",
+      "imageUrl": "https://via.placeholder.com/300x200?text=Raja+Sate"
+    },
+    {
+      "id": "rest_005",
+      "name": "Wisata Bahari Restaurant",
+      "category": "Restaurant",
+      "latitude": 1.4689,
+      "longitude": 124.8267,
+      "address": "Jl. Ade Irma Suryani, Manado",
+      "phone": "+62 431 567890",
+      "discount": 25,
+      "freeFood": false,
+      "description": "Beachfront dining with fresh seafood",
+      "imageUrl": "https://via.placeholder.com/300x200?text=Wisata+Bahari"
+    },
+    {
+      "id": "rest_006",
+      "name": "Wahaha Seafood & Chinese",
+      "category": "Restaurant",
+      "latitude": 1.4823,
+      "longitude": 124.8389,
+      "address": "Jl. Manado Kabar Timur, Manado",
+      "phone": "+62 431 678901",
+      "discount": 50,
+      "freeFood": false,
+      "description": "Chinese seafood and dim sum",
+      "imageUrl": "https://via.placeholder.com/300x200?text=Wahaha"
+    }
+  ],
+  "supermarkets": [
+    {
+      "id": "shop_001",
+      "name": "Jumbo Pasar Swalayan",
+      "category": "Supermarket",
+      "latitude": 1.4756,
+      "longitude": 124.8234,
+      "address": "Jl. 23 Januari, Manado",
+      "phone": "+62 431 111111",
+      "discount": 25,
+      "freeFood": false,
+      "description": "Traditional supermarket with groceries",
+      "imageUrl": "https://via.placeholder.com/300x200?text=Jumbo+Pasar"
+    },
+    {
+      "id": "shop_002",
+      "name": "Golden Supermarket",
+      "category": "Supermarket",
+      "latitude": 1.4834,
+      "longitude": 124.8401,
+      "address": "Jl. Dr. Sutomo, Manado",
+      "phone": "+62 431 222222",
+      "discount": 50,
+      "freeFood": true,
+      "description": "Quality groceries and household items",
+      "imageUrl": "https://via.placeholder.com/300x200?text=Golden+Super"
+    },
+    {
+      "id": "shop_003",
+      "name": "Gelael Signature",
+      "category": "Supermarket",
+      "latitude": 1.4901,
+      "longitude": 124.8467,
+      "address": "Mall Manado Town Square, Manado",
+      "phone": "+62 431 333333",
+      "discount": 75,
+      "freeFood": true,
+      "description": "Premium supermarket chain",
+      "imageUrl": "https://via.placeholder.com/300x200?text=Gelael"
+    },
+    {
+      "id": "shop_004",
+      "name": "FreshMart Bahu Mall",
+      "category": "Supermarket",
+      "latitude": 1.4723,
+      "longitude": 124.8201,
+      "address": "Bahu Mall, Manado",
+      "phone": "+62 431 444444",
+      "discount": 25,
+      "freeFood": false,
+      "description": "Fresh produce and quality meats",
+      "imageUrl": "https://via.placeholder.com/300x200?text=FreshMart"
+    },
+    {
+      "id": "shop_005",
+      "name": "True Farm Manado",
+      "category": "Supermarket",
+      "latitude": 1.4867,
+      "longitude": 124.8334,
+      "address": "Jl. 17 Agustus, Manado",
+      "phone": "+62 431 555555",
+      "discount": 50,
+      "freeFood": true,
+      "description": "Organic and local farm products",
+      "imageUrl": "https://via.placeholder.com/300x200?text=True+Farm"
+    }
+  ]
+}
